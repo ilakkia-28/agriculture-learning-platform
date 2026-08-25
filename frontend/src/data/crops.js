@@ -1,0 +1,25 @@
+const crops = [
+  { id: 1, name: "Rice" },
+  { id: 2, name: "Wheat" },
+  { id: 3, name: "Maize" },
+  { id: 4, name: "Pulses" },
+  { id: 5, name: "Oilseeds" },
+  { id: 6, name: "Cotton" },
+  { id: 7, name: "Sugarcane" },
+  { id: 8, name: "Coffee" },
+  { id: 9, name: "Tea" },
+  { id: 10, name: "Cocoa" },
+  { id: 11, name: "Coconut" },
+  { id: 12, name: "Rubber" },
+  { id: 13, name: "Banana" },
+  { id: 14, name: "Mango" },
+  { id: 15, name: "Vegetables" },
+  { id: 16, name: "Fruits (General)" },
+  { id: 17, name: "Spices" },
+  { id: 18, name: "Pepper" },
+  { id: 19, name: "Cardamom" },
+  { id: 20, name: "Cashew" },
+  { id: 21, name: "Oil Palm" },
+];
+
+export default crops;
