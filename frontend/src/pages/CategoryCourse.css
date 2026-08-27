@@ -1,0 +1,84 @@
+.category-course {
+  min-height: 100vh;
+  background: #f8faf7;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+}
+
+.category-header {
+  padding: 70px 7%;
+  text-align: center;
+  background: #eef7ed;
+}
+
+.course-label {
+  color: #2f7d32;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.category-header h1 {
+  font-size: 48px;
+  margin: 15px 0;
+}
+
+.category-header p {
+  color: #5b6470;
+  font-size: 17px;
+}
+
+.selected-types {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.selected-types span {
+  padding: 10px 20px;
+  background: white;
+  border-radius: 20px;
+  color: #2f7d32;
+  font-weight: bold;
+  border: 1px solid #d8e8d5;
+}
+
+.learning-path {
+  padding: 70px 7%;
+  text-align: center;
+}
+
+.learning-path h2 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.learning-description {
+  color: #6b7280;
+}
+
+.coming-soon {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 50px 30px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+}
+
+.coming-icon {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.coming-soon h3 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.coming-soon p {
+  color: #6b7280;
+  line-height: 1.6;
+}

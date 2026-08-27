@@ -1,0 +1,100 @@
+.crop-catalog {
+  min-height: 100vh;
+  padding: 70px 7%;
+  background: #f8faf7;
+  font-family: Arial, sans-serif;
+}
+
+.catalog-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.catalog-label {
+  color: #2f7d32;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.catalog-header h1 {
+  margin: 12px 0;
+  font-size: 42px;
+  color: #1f2937;
+}
+
+.catalog-header p {
+  color: #6b7280;
+  font-size: 17px;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.catalog-card {
+  padding: 30px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.catalog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.catalog-icon {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.catalog-card h2 {
+  margin-bottom: 10px;
+  color: #1f2937;
+}
+
+.catalog-card p {
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.catalog-card button {
+  margin-top: 15px;
+  padding: 11px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2f7d32;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.catalog-card button:hover {
+  background: #256428;
+}
+
+@media (max-width: 900px) {
+  .catalog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .crop-catalog {
+    padding: 50px 5%;
+  }
+
+  .catalog-header h1 {
+    font-size: 34px;
+  }
+
+  .catalog-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,6 +1,6 @@
 import './Home.css';
 import crops from '../data/crops';
-
+import { Link } from 'react-router-dom';
 function Home() {
   return (
     <div className="home">
@@ -32,9 +32,9 @@ function Home() {
             designed for smallholder farmers.
           </p>
 
-          <button className="explore-btn">
-            Explore Courses
-          </button>
+          <Link to="/crops" className="explore-btn">
+  Explore Courses
+</Link>
         </div>
 
         <div className="hero-image">

@@ -1,0 +1,250 @@
+.coffee-course {
+  min-height: 100vh;
+  background: #f8faf7;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+}
+
+/* Hero */
+
+.coffee-hero {
+  min-height: 480px;
+  padding: 70px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  background: #eef7ed;
+}
+
+.coffee-hero-content {
+  max-width: 650px;
+}
+
+.course-label {
+  color: #2f7d32;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.coffee-hero h1 {
+  font-size: 58px;
+  margin: 15px 0;
+}
+
+.coffee-hero p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #5b6470;
+}
+
+.start-course-btn {
+  margin-top: 20px;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 8px;
+  background: #2f7d32;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.coffee-visual {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: #d8ebd5;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 120px;
+}
+
+/* Overview */
+
+.coffee-overview {
+  padding: 70px 7%;
+  text-align: center;
+  background: white;
+}
+
+.coffee-overview h2,
+.coffee-varieties h2 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.coffee-overview > p {
+  color: #6b7280;
+}
+
+.course-info-grid {
+  margin-top: 40px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.course-info-card {
+  padding: 30px 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.course-info-card span {
+  font-size: 40px;
+}
+
+.course-info-card h3 {
+  margin: 15px 0 10px;
+}
+
+.course-info-card p {
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* Varieties */
+
+.coffee-varieties {
+  padding: 70px 7%;
+  text-align: center;
+}
+
+.variety-grid {
+  margin-top: 35px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.variety-card {
+  padding: 40px 20px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.variety-card h3 {
+  font-size: 22px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+  .coffee-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .course-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .variety-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+
+  .coffee-hero {
+    padding: 50px 5%;
+  }
+
+  .coffee-hero h1 {
+    font-size: 42px;
+  }
+
+  .coffee-visual {
+    width: 220px;
+    height: 220px;
+    font-size: 90px;
+  }
+
+  .course-info-grid,
+  .variety-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Categories */
+
+.coffee-categories {
+  padding: 70px 7%;
+  text-align: center;
+  background: #f8faf7;
+}
+
+.coffee-categories h2 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.coffee-categories > p {
+  color: #6b7280;
+  margin-bottom: 40px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.category-card {
+  padding: 40px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.category-card h3 {
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+.category-types {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.category-types span {
+  padding: 10px 18px;
+  background: #eef7ed;
+  border-radius: 20px;
+  color: #2f7d32;
+  font-weight: bold;
+}
+
+.category-btn {
+  display: inline-block;
+  padding: 12px 22px;
+  background: #2f7d32;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.category-btn:hover {
+  background: #256428;
+}
+
+@media (max-width: 600px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+}
